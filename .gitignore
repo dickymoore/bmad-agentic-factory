@@ -1,0 +1,116 @@
+# Dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+bun.lock
+deno.lock
+pnpm-workspace.yaml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+
+# System
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+dist/
+coverage/
+test-output/
+playwright-report/
+test-results/
+validation-report-[0-9]*.md
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Local AI/dev tooling
+CLAUDE.md
+CLAUDE.local.md
+.ai/
+.augment/
+.clinerules
+.codex/
+.claude/
+.crush/
+.cursor/
+.gemini/
+.iflow/
+.idea/
+.kilocodemodes/
+.kiro/
+.mcp.json
+.opencode/
+.qwen/
+.roo/
+.rovodev/
+.serena/
+.trae/
+.vscode/
+.windsurf/
+z*/
+
+# BMAD generated at install/runtime
+_bmad/
+_bmad-output/
+_progress/
+progress/
+.story-automator-active
+
+# Generated skills mirrors
+.*/skills
+!.agents/
+!.agents/**
+
+# Temporary factory-v1 scope filter
+# Hide bundled upstream skill packs until repo ownership is settled.
+/.agents/skills/gds-*/
+/.agents/skills/bmad-cis-*/
+/.agents/skills/wds-*/
+/.agents/skills/bmad-create-prd/
+/.agents/skills/bmad-edit-prd/
+/.agents/skills/bmad-validate-prd/
+
+# Keep current factory-v1 candidates visible
+!/.agents/skills/wds-0-project-setup/
+!/.agents/skills/wds-0-project-setup/**
+!/.agents/skills/bmad-bmb-setup/
+!/.agents/skills/bmad-bmb-setup/**
+!/.agents/skills/bmad-help/
+!/.agents/skills/bmad-help/**
+!/.agents/skills/bmad-document-project/
+!/.agents/skills/bmad-document-project/**
+!/.agents/skills/bmad-generate-project-context/
+!/.agents/skills/bmad-generate-project-context/**
+!/.agents/skills/bmad-customize/
+!/.agents/skills/bmad-customize/**
+!/.agents/skills/bmad-index-docs/
+!/.agents/skills/bmad-index-docs/**
+!/.agents/skills/bmad-spec/
+!/.agents/skills/bmad-spec/**
+!/.agents/skills/bmad-agent-tech-writer/
+!/.agents/skills/bmad-agent-tech-writer/**
+!/.agents/skills/bmad-checkpoint-preview/
+!/.agents/skills/bmad-checkpoint-preview/**
+!/.agents/skills/bmad-review-adversarial-general/
+!/.agents/skills/bmad-review-adversarial-general/**
+!/.agents/skills/bmad-review-edge-case-hunter/
+!/.agents/skills/bmad-review-edge-case-hunter/**
+!/.agents/skills/bmad-investigate/
+!/.agents/skills/bmad-investigate/**
